@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 800" width="1500" height="800">
+  <defs>
+    <style>
+      .paper { fill: #F2E9D8; }
+      .border-line { stroke: #D8CDB7; stroke-width: 1; fill: none; }
+      .eyebrow { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; letter-spacing: 3px; fill: #6B7C73; font-size: 13px; }
+      .title { font-family: 'Crimson Pro', Georgia, serif; font-weight: 600; fill: #1F3D34; }
+      .title-italic { font-family: 'Crimson Pro', Georgia, serif; font-style: italic; fill: #1F3D34; }
+      .ns-card-fill { fill: #FAF3E1; }
+      .ns-card-border { stroke: #2D5F4E; stroke-width: 1.5; }
+      .ns-header-pill { fill: #2D5F4E; }
+      .ns-header-text { font-family: 'SF Mono', Menlo, monospace; fill: #FAF3E1; font-size: 13px; font-weight: 600; }
+      .ns-label { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; fill: #6B7C73; font-size: 11px; letter-spacing: 1px; }
+      .ns-value { font-family: 'Crimson Pro', Georgia, serif; fill: #1F3D34; font-size: 14px; }
+      .ns-value-mono { font-family: 'SF Mono', Menlo, monospace; fill: #2D5F4E; font-size: 12px; }
+      .step-circle { fill: #2D5F4E; }
+      .step-circle-text { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 700; fill: #FAF3E1; font-size: 14px; }
+      .step-title { font-family: 'Crimson Pro', Georgia, serif; font-weight: 600; fill: #1F3D34; font-size: 16px; }
+      .step-body { font-family: 'Crimson Pro', Georgia, serif; font-style: italic; fill: #4A5D54; font-size: 13px; }
+      .flow-arrow { stroke: #8E9A8E; stroke-width: 1.5; fill: none; stroke-dasharray: 4 4; }
+      .footer-callout { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; letter-spacing: 3px; fill: #6B7C73; font-size: 12px; }
+      .week-marker-fill { fill: #E8E4D2; }
+      .week-marker-text { font-family: 'Crimson Pro', Georgia, serif; font-weight: 600; fill: #2D5F4E; font-size: 13px; }
+    </style>
+  </defs>
+
+  <rect class="paper" width="1500" height="800"/>
+  <rect class="border-line" x="40" y="40" width="1420" height="720"/>
+
+  <text class="eyebrow" x="750" y="100" text-anchor="middle">STEP 4 · THE MEMORY LAYER</text>
+  <line x1="650" y1="118" x2="850" y2="118" stroke="#D8CDB7" stroke-width="1"/>
+
+  <text x="750" y="170" text-anchor="middle" font-size="34">
+    <tspan class="title">One namespace per unit. The agent learns </tspan>
+    <tspan class="title-italic">what to keep</tspan>
+    <tspan class="title">.</tspan>
+  </text>
+
+  <rect class="ns-card-fill ns-card-border" x="80" y="220" width="640" height="490" rx="4"/>
+
+  <rect class="ns-header-pill" x="80" y="220" width="640" height="36"/>
+  <text class="ns-header-text" x="105" y="244">unit.growth_team</text>
+
+  <text class="ns-label" x="105" y="290">OWNER</text>
+  <text class="ns-value" x="105" y="312">"VP Growth"</text>
+
+  <text class="ns-label" x="105" y="345">ACTIVE WORK</text>
+  <text class="ns-value" x="105" y="367">— Q3 outbound to mid-market SaaS</text>
+  <text class="ns-value" x="105" y="386">— activation email series</text>
+
+  <text class="ns-label" x="105" y="420">VOICE RULES</text>
+  <text class="ns-value-mono" x="105" y="442">max_sentence_length: 18</text>
+  <text class="ns-value-mono" x="105" y="460">banned_phrases: ["synergy", "best in class"]</text>
+
+  <text class="ns-label" x="105" y="493">OFF LIMITS</text>
+  <text class="ns-value" x="105" y="515">— the partnership under NDA</text>
+
+  <text class="ns-label" x="105" y="548">WHAT THE OWNER ALWAYS DOES</text>
+  <text class="ns-value" x="105" y="570">Shortens the deal section, drops "pipeline."</text>
+  <text class="ns-value" x="105" y="589">Cuts forward-looking commitments.</text>
+
+  <text class="ns-label" x="105" y="622">KEPT ALMOST UNEDITED</text>
+  <text class="ns-value-mono" x="105" y="644">→ last week's note (barely touched)</text>
+  <text class="ns-value-mono" x="105" y="662">→ the week before (barely touched)</text>
+
+  <line class="flow-arrow" x1="720" y1="380" x2="800" y2="380"/>
+  <polyline points="790,373 803,380 790,387" stroke="#8E9A8E" stroke-width="1.5" fill="none" stroke-dasharray="0"/>
+
+  <circle class="step-circle" cx="830" cy="290" r="22"/>
+  <text class="step-circle-text" x="830" y="296" text-anchor="middle">1</text>
+  <text class="step-title" x="870" y="285">Skill loads the namespace</text>
+  <text class="step-body" x="870" y="307">At the start of every run, the skill reads this unit's</text>
+  <text class="step-body" x="870" y="324">namespace from Hermes's FTS5 memory store.</text>
+
+  <circle class="step-circle" cx="830" cy="385" r="22"/>
+  <text class="step-circle-text" x="830" y="391" text-anchor="middle">2</text>
+  <text class="step-title" x="870" y="380">Draft lands in Slack</text>
+  <text class="step-body" x="870" y="402">The note respects the voice rules, the off-limits topics,</text>
+  <text class="step-body" x="870" y="419">and the edits the owner makes every time.</text>
+
+  <circle class="step-circle" cx="830" cy="480" r="22"/>
+  <text class="step-circle-text" x="830" y="486" text-anchor="middle">3</text>
+  <text class="step-title" x="870" y="475">The owner edits, ships</text>
+  <text class="step-body" x="870" y="497">They trim the parts they always trim, send it up,</text>
+  <text class="step-body" x="870" y="514">and move on with the morning.</text>
+
+  <circle class="step-circle" cx="830" cy="575" r="22"/>
+  <text class="step-circle-text" x="830" y="581" text-anchor="middle">4</text>
+  <text class="step-title" x="870" y="570">The diff feeds back in</text>
+  <text class="step-body" x="870" y="592">FTS5 + an LLM pass condense the edits into stable facts.</text>
+  <text class="step-body" x="870" y="609">The namespace gets sharper every cycle.</text>
+
+  <path class="flow-arrow" d="M 830 600 Q 830 720 720 720 Q 600 720 600 700 L 600 670"/>
+  <polyline points="593,680 600,667 607,680" stroke="#8E9A8E" stroke-width="1.5" fill="none"/>
+
+  <rect class="week-marker-fill" x="1170" y="280" width="240" height="36" rx="4"/>
+  <text class="week-marker-text" x="1290" y="304" text-anchor="middle">Week 1: new-hire draft</text>
+
+  <rect class="week-marker-fill" x="1170" y="370" width="240" height="36" rx="4"/>
+  <text class="week-marker-text" x="1290" y="394" text-anchor="middle">Week 4: passable</text>
+
+  <rect class="week-marker-fill" x="1170" y="460" width="240" height="36" rx="4"/>
+  <text class="week-marker-text" x="1290" y="484" text-anchor="middle">Week 7: close to the owner</text>
+
+  <rect class="week-marker-fill" x="1170" y="550" width="240" height="36" rx="4"/>
+  <text class="week-marker-text" x="1290" y="574" text-anchor="middle">Week 10: minor edits only</text>
+
+  <text class="footer-callout" x="80" y="755">@nifinet · Sortlist</text>
+  <text class="footer-callout" x="1420" y="755" text-anchor="end">PER-UNIT NAMESPACE → COMPOUNDING OUTPUT</text>
+</svg>

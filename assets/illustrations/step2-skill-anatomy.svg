@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 800" width="1500" height="800">
+  <defs>
+    <style>
+      .paper { fill: #F2E9D8; }
+      .border-line { stroke: #D8CDB7; stroke-width: 1; fill: none; }
+      .eyebrow { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; letter-spacing: 3px; fill: #6B7C73; font-size: 13px; }
+      .title { font-family: 'Crimson Pro', Georgia, serif; font-weight: 600; fill: #1F3D34; }
+      .title-italic { font-family: 'Crimson Pro', Georgia, serif; font-style: italic; fill: #1F3D34; }
+      .file-fill { fill: #FAF3E1; stroke: #2D5F4E; stroke-width: 1.5; }
+      .file-header { fill: #2D5F4E; }
+      .file-header-text { font-family: 'SF Mono', Menlo, monospace; fill: #FAF3E1; font-size: 14px; font-weight: 600; }
+      .zone { fill: #E8E4D2; stroke: #B8C5B8; stroke-width: 1; }
+      .zone-label { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 700; letter-spacing: 1.5px; fill: #2D5F4E; font-size: 12px; }
+      .mono { font-family: 'SF Mono', Menlo, monospace; fill: #1F3D34; font-size: 13px; }
+      .mono-dim { font-family: 'SF Mono', Menlo, monospace; fill: #6B7C73; font-size: 13px; }
+      .arrow { stroke: #8E9A8E; stroke-width: 1.5; fill: none; stroke-dasharray: 4 4; }
+      .arrow-lab { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; letter-spacing: 1px; fill: #6B7C73; font-size: 11px; }
+      .out-fill { fill: #FAF3E1; stroke: #D8CDB7; stroke-width: 1; }
+      .out-header { fill: #355847; }
+      .out-flag { font-family: 'Helvetica Neue', Arial, sans-serif; fill: #C84B3A; font-size: 14px; font-weight: 600; }
+      .out-prose { font-family: 'Crimson Pro', Georgia, serif; fill: #1F3D34; font-size: 13px; }
+      .cap { font-family: 'Crimson Pro', Georgia, serif; font-style: italic; fill: #4A5D54; font-size: 13px; }
+      .footer-callout { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; letter-spacing: 3px; fill: #6B7C73; font-size: 12px; }
+    </style>
+  </defs>
+
+  <rect class="paper" width="1500" height="800"/>
+  <rect class="border-line" x="40" y="40" width="1420" height="720"/>
+
+  <text class="eyebrow" x="750" y="100" text-anchor="middle">STEP 2 · ANATOMY OF A SKILL</text>
+  <line x1="650" y1="118" x2="850" y2="118" stroke="#D8CDB7" stroke-width="1"/>
+
+  <text x="750" y="170" text-anchor="middle" font-size="34">
+    <tspan class="title">A skill is one file: frontmatter, steps, </tspan>
+    <tspan class="title-italic">failure modes</tspan>
+    <tspan class="title">.</tspan>
+  </text>
+
+  <!-- File card -->
+  <rect class="file-fill" x="80" y="220" width="720" height="500" rx="4"/>
+  <rect class="file-header" x="80" y="220" width="720" height="36"/>
+  <text class="file-header-text" x="105" y="244">weekly-business-digest/SKILL.md</text>
+
+  <!-- Zone 1: frontmatter -->
+  <rect class="zone" x="100" y="276" width="680" height="120" rx="4"/>
+  <text class="zone-label" x="118" y="298">FRONTMATTER · read at startup</text>
+  <text class="mono" x="118" y="322">name: weekly-business-digest</text>
+  <text class="mono" x="118" y="344">description: one status note per active unit...</text>
+  <text class="mono-dim" x="118" y="366">cadence: weekly</text>
+  <text class="mono-dim" x="118" y="386">compatibility: needs CRM + project-tracker MCP</text>
+
+  <!-- Zone 2: steps -->
+  <rect class="zone" x="100" y="410" width="680" height="170" rx="4"/>
+  <text class="zone-label" x="118" y="432">STEPS · the work</text>
+  <text class="mono" x="118" y="456">1  load units.yml, iterate active units</text>
+  <text class="mono" x="118" y="478">2  pull last 7 days: CRM · tracker · Slack</text>
+  <text class="mono" x="118" y="500">3  write a 200-word note, plain prose</text>
+  <text class="mono" x="118" y="522">4  open with a red flag if anything slipped</text>
+  <text class="mono" x="118" y="544">5  post to the unit's channel</text>
+
+  <!-- Zone 3: failure modes -->
+  <rect class="zone" x="100" y="594" width="680" height="108" rx="4"/>
+  <text class="zone-label" x="118" y="616">FAILURE MODES · when the world is messy</text>
+  <text class="mono" x="118" y="640">source down  → write from the rest, flag the gap</text>
+  <text class="mono" x="118" y="662">zero activity → say so, never invent a status</text>
+  <text class="mono-dim" x="118" y="684">the part most people skip, and the reason agents lie</text>
+
+  <!-- Arrow to output -->
+  <line class="arrow" x1="805" y1="460" x2="900" y2="460"/>
+  <polyline points="888,453 903,460 888,467" stroke="#8E9A8E" stroke-width="1.5" fill="none"/>
+  <text class="arrow-lab" x="852" y="445" text-anchor="middle">RUNS →</text>
+
+  <!-- Output note -->
+  <rect class="out-fill" x="910" y="300" width="500" height="300" rx="4"/>
+  <rect class="out-header" x="910" y="300" width="500" height="34"/>
+  <text class="file-header-text" x="932" y="323">#growth-team · Monday 7:01am</text>
+  <text class="out-flag" x="935" y="368">⚑ Enterprise renewal has gone quiet 9 days.</text>
+  <text class="out-prose" x="935" y="398">The Q3 outbound set launched on schedule and the</text>
+  <text class="out-prose" x="935" y="418">activation series shipped Tuesday. Two deals advanced,</text>
+  <text class="out-prose" x="935" y="438">one stalled at procurement. The tracker shows the</text>
+  <text class="out-prose" x="935" y="458">homepage rebuild closing Thursday. Three new tickets</text>
+  <text class="out-prose" x="935" y="478">opened, two from the same account asking for scope we</text>
+  <text class="out-prose" x="935" y="498">have not quoted. The owner should look at the renewal</text>
+  <text class="out-prose" x="935" y="518">first; everything else is on track for the week.</text>
+  <text class="cap" x="935" y="556">A note the owner forwards as is, worst news first,</text>
+  <text class="cap" x="935" y="576">no dashboard, no bullet soup.</text>
+
+  <text class="footer-callout" x="80" y="752">@nifinet · Sortlist</text>
+  <text class="footer-callout" x="1420" y="752" text-anchor="end">ONE FILE · TESTED IN CLAUDE CODE · RUN IN HERMES</text>
+</svg>

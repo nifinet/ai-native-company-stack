@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 700" width="1500" height="700">
+  <defs>
+    <style>
+      .paper { fill: #F2E9D8; }
+      .border-line { stroke: #D8CDB7; stroke-width: 1; fill: none; }
+      .eyebrow { font-family: 'Helvetica Neue', 'Inter', Arial, sans-serif; font-weight: 600; letter-spacing: 3px; fill: #6B7C73; font-size: 13px; }
+      .title { font-family: 'Crimson Pro', 'Source Serif Pro', Georgia, serif; font-weight: 600; fill: #1F3D34; }
+      .title-italic { font-family: 'Crimson Pro', Georgia, serif; font-style: italic; fill: #1F3D34; }
+      .card-fill { fill: #FAF3E1; }
+      .card-border { stroke: #D8CDB7; stroke-width: 1; }
+      .card-num { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; letter-spacing: 1.5px; fill: #2D5F4E; font-size: 12px; }
+      .card-title { font-family: 'Crimson Pro', Georgia, serif; font-weight: 600; fill: #1F3D34; font-size: 17px; }
+      .card-sub { font-family: 'Crimson Pro', Georgia, serif; font-style: italic; fill: #4A5D54; font-size: 12px; }
+      .callout-fill { fill: #E8E4D2; }
+      .callout-border { stroke: #B8C5B8; stroke-width: 1; }
+      .callout-text { font-family: 'Crimson Pro', Georgia, serif; fill: #1F3D34; font-size: 15px; }
+      .callout-highlight { font-family: 'Crimson Pro', Georgia, serif; font-weight: 600; fill: #2D5F4E; font-size: 15px; }
+      .footer-callout { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; letter-spacing: 3px; fill: #6B7C73; font-size: 12px; }
+      .dot-green { fill: #5A8C6F; }
+      .dot-yellow { fill: #D9A93B; }
+      .dot-red { fill: #C84B3A; }
+    </style>
+  </defs>
+
+  <rect class="paper" width="1500" height="700"/>
+  <rect class="border-line" x="40" y="40" width="1420" height="620"/>
+
+  <text class="eyebrow" x="750" y="100" text-anchor="middle">THE SIX JOBS WORTH HANDING OVER</text>
+  <line x1="640" y1="118" x2="860" y2="118" stroke="#D8CDB7" stroke-width="1"/>
+
+  <text x="750" y="170" text-anchor="middle" font-size="38">
+    <tspan class="title">The six jobs every company runs </tspan>
+    <tspan class="title-italic">on repeat</tspan>
+    <tspan class="title">.</tspan>
+  </text>
+
+  <rect class="card-fill card-border" x="100" y="225" width="420" height="130" rx="4"/>
+  <text class="card-num" x="120" y="250">01 · CLOCK · MON 7AM</text>
+  <circle class="dot-green" cx="490" cy="246" r="5"/>
+  <text class="card-title" x="120" y="285">Monday business digest</text>
+  <text class="card-sub" x="120" y="310">A short note per team, account, or product line. Pulled from</text>
+  <text class="card-sub" x="120" y="328">tracker, CRM, Slack. Red items first. Posted to its channel.</text>
+
+  <rect class="card-fill card-border" x="540" y="225" width="420" height="130" rx="4"/>
+  <text class="card-num" x="560" y="250">02 · EVENT · NEW LEAD</text>
+  <circle class="dot-green" cx="930" cy="246" r="5"/>
+  <text class="card-title" x="560" y="285">Lead enrichment brief</text>
+  <text class="card-sub" x="560" y="310">A one-page read into the deal record before the first call.</text>
+  <text class="card-sub" x="560" y="328">Who they are, what the company does, prior touches.</text>
+
+  <rect class="card-fill card-border" x="980" y="225" width="420" height="130" rx="4"/>
+  <text class="card-num" x="1000" y="250">03 · EVENT · BRIEF READY</text>
+  <circle class="dot-green" cx="1370" cy="246" r="5"/>
+  <text class="card-title" x="1000" y="285">Content draft engine</text>
+  <text class="card-sub" x="1000" y="310">Three rough drafts in your brand voice, different angles.</text>
+  <text class="card-sub" x="1000" y="328">A writer picks one and finishes it.</text>
+
+  <rect class="card-fill card-border" x="100" y="380" width="420" height="130" rx="4"/>
+  <text class="card-num" x="120" y="405">04 · CLOCK · DAILY 9AM</text>
+  <circle class="dot-yellow" cx="490" cy="401" r="5"/>
+  <text class="card-title" x="120" y="440">Morning radar</text>
+  <text class="card-sub" x="120" y="465">Mentions, competitor moves, funding, in-market signals across</text>
+  <text class="card-sub" x="120" y="483">X, LinkedIn, Reddit, HN, web. Ranked digest to #radar.</text>
+
+  <rect class="card-fill card-border" x="540" y="380" width="420" height="130" rx="4"/>
+  <text class="card-num" x="560" y="405">05 · CLOCK · FRI 4PM</text>
+  <circle class="dot-green" cx="930" cy="401" r="5"/>
+  <text class="card-title" x="560" y="440">Friday retro prep</text>
+  <text class="card-sub" x="560" y="465">Closed work, deal movement, flagged incidents.</text>
+  <text class="card-sub" x="560" y="483">Wins, misses, numbers, questions for Monday.</text>
+
+  <rect class="card-fill card-border" x="980" y="380" width="420" height="130" rx="4"/>
+  <text class="card-num" x="1000" y="405">06 · EVENT · TASK TO REVIEW</text>
+  <circle class="dot-red" cx="1370" cy="401" r="5"/>
+  <text class="card-title" x="1000" y="440">Output QA</text>
+  <text class="card-sub" x="1000" y="465">A last pass before anything leaves the building. Links,</text>
+  <text class="card-sub" x="1000" y="483">banned words, brand rules, naming. Hard fails block.</text>
+
+  <rect class="callout-fill callout-border" x="100" y="540" width="1300" height="65" rx="4"/>
+  <text x="750" y="568" text-anchor="middle">
+    <tspan class="callout-highlight">Six jobs. One repo. </tspan>
+    <tspan class="callout-text">Each is one </tspan>
+    <tspan class="callout-text" font-style="italic">SKILL.md </tspan>
+    <tspan class="callout-text">folder. Three run on a clock, three fire on an event.</tspan>
+  </text>
+  <text class="callout-text" x="750" y="590" text-anchor="middle" font-size="13" font-style="italic" fill="#6B7C73">This guide builds the first two end to end. The other four follow the same shape.</text>
+
+  <text class="footer-callout" x="80" y="638">@nifinet · Sortlist</text>
+  <text class="footer-callout" x="1420" y="638" text-anchor="end">DAY-ONE PAYOFF → MEMORY COMPOUNDS</text>
+</svg>

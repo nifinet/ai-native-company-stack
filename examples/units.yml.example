@@ -1,0 +1,47 @@
+# Example units list used by the ai-native-company-stack skills.
+# Copy this file to units.yml at the repo root, fill in your real units,
+# and gitignore the result (units.yml is in .gitignore by default).
+#
+# A unit is a slice of the company you want one weekly note about: a team,
+# an account, or a product line. Set `kind` to team, account, or product.
+
+units:
+  - slug: growth_team
+    name: Growth Team
+    kind: team
+    status: active
+    owner: VP Growth
+    slack_channel: "#growth-team"
+    project_tracker_id: "00000000-0000-0000-0000-000000000000"  # Notion page ID, Linear project ID, etc.
+    crm_org_id: 12345                                            # whichever ID your CRM uses (Pipedrive org_id, HubSpot company_id, Salesforce Account ID, etc.)
+    voice_notes: |
+      Direct, no jargon. Sentences under 18 words. Avoids comparatives like
+      "best in class". Uses present tense for current state.
+    banned_topics:
+      - "the unannounced pricing change"
+      - "the partnership under NDA"
+    voice_rules:
+      max_sentence_length: 18
+      banned_phrases:
+        - "synergy"
+        - "best in class"
+
+  - slug: northwind_account
+    name: Northwind (key account)
+    kind: account
+    status: active
+    owner: Marcus Lee
+    slack_channel: "#account-northwind"
+    project_tracker_id: "00000000-0000-0000-0000-000000000001"
+    crm_org_id: 67890
+    voice_notes: |
+      Conversational. Mix of long and short sentences. Light humor allowed.
+    banned_topics: []
+
+  - slug: legacy_product
+    name: Legacy Product (sunset)
+    kind: product
+    status: archived
+    owner: null
+    slack_channel: null
+    voice_notes: ""

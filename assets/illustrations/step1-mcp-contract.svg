@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 800" width="1500" height="800">
+  <defs>
+    <style>
+      .paper { fill: #F2E9D8; }
+      .border-line { stroke: #D8CDB7; stroke-width: 1; fill: none; }
+      .eyebrow { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; letter-spacing: 3px; fill: #6B7C73; font-size: 13px; }
+      .title { font-family: 'Crimson Pro', Georgia, serif; font-weight: 600; fill: #1F3D34; }
+      .title-italic { font-family: 'Crimson Pro', Georgia, serif; font-style: italic; fill: #1F3D34; }
+      .row-label { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; letter-spacing: 1.5px; fill: #6B7C73; font-size: 11px; }
+      .node-cream { fill: #FAF3E1; stroke: #D8CDB7; stroke-width: 1; }
+      .node-highlight { fill: #E8E4D2; stroke: #2D5F4E; stroke-width: 1.5; }
+      .node-text-bold { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; fill: #1F3D34; font-size: 14px; }
+      .node-mono { font-family: 'SF Mono', 'JetBrains Mono', Menlo, monospace; fill: #2D5F4E; font-size: 12px; }
+      .connector { stroke: #B8C5B8; stroke-width: 1; fill: none; stroke-dasharray: 2 3; }
+      .vendor-text { font-family: 'Helvetica Neue', Arial, sans-serif; font-style: italic; fill: #4A5D54; font-size: 11px; }
+      .callout { font-family: 'Crimson Pro', Georgia, serif; font-style: italic; fill: #4A5D54; font-size: 14px; }
+      .footer-callout { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; letter-spacing: 3px; fill: #6B7C73; font-size: 12px; }
+    </style>
+  </defs>
+
+  <rect class="paper" width="1500" height="800"/>
+  <rect class="border-line" x="40" y="40" width="1420" height="720"/>
+
+  <text class="eyebrow" x="750" y="100" text-anchor="middle">STEP 1 · THE CONNECTION LAYER</text>
+  <line x1="650" y1="118" x2="850" y2="118" stroke="#D8CDB7" stroke-width="1"/>
+
+  <text x="750" y="170" text-anchor="middle" font-size="36">
+    <tspan class="title">Skills speak </tspan>
+    <tspan class="title-italic">standard names</tspan>
+    <tspan class="title">. Vendors stay swappable.</tspan>
+  </text>
+
+  <text class="row-label" x="80" y="240">SKILLS · VENDOR-AGNOSTIC</text>
+  <line x1="80" y1="252" x2="350" y2="252" stroke="#D8CDB7"/>
+
+  <rect class="node-cream" x="80" y="265" width="280" height="55" rx="4"/>
+  <text class="node-text-bold" x="220" y="290" text-anchor="middle">weekly-business-digest</text>
+  <text class="vendor-text" x="220" y="308" text-anchor="middle">reads CRM + tracker per unit</text>
+
+  <rect class="node-cream" x="390" y="265" width="280" height="55" rx="4"/>
+  <text class="node-text-bold" x="530" y="290" text-anchor="middle">lead-enrichment-brief</text>
+  <text class="vendor-text" x="530" y="308" text-anchor="middle">reads deal + prior touches for a new lead</text>
+
+  <rect class="node-cream" x="700" y="265" width="280" height="55" rx="4"/>
+  <text class="node-text-bold" x="840" y="290" text-anchor="middle">weekly-retro-prep</text>
+  <text class="vendor-text" x="840" y="308" text-anchor="middle">reads deal movement, the week's wins and misses</text>
+
+  <rect class="node-cream" x="1010" y="265" width="280" height="55" rx="4"/>
+  <text class="node-text-bold" x="1150" y="290" text-anchor="middle">+ any future skill</text>
+  <text class="vendor-text" x="1150" y="308" text-anchor="middle">that touches your CRM data</text>
+
+  <line class="connector" x1="220" y1="320" x2="220" y2="390"/>
+  <line class="connector" x1="530" y1="320" x2="530" y2="390"/>
+  <line class="connector" x1="840" y1="320" x2="840" y2="390"/>
+  <line class="connector" x1="1150" y1="320" x2="1150" y2="390"/>
+
+  <text class="row-label" x="80" y="380">FOUR STANDARD TOOL NAMES · THE CONTRACT</text>
+  <line x1="80" y1="392" x2="500" y2="392" stroke="#D8CDB7"/>
+
+  <rect class="node-highlight" x="80" y="405" width="1210" height="80" rx="4"/>
+  <text class="node-mono" x="220" y="438" text-anchor="middle">list_deals(status, limit)</text>
+  <text class="node-mono" x="530" y="438" text-anchor="middle">get_deal(deal_id)</text>
+  <text class="node-mono" x="840" y="438" text-anchor="middle">list_contacts(query, limit)</text>
+  <text class="node-mono" x="1150" y="438" text-anchor="middle">get_contact(contact_id)</text>
+  <text class="vendor-text" x="685" y="468" text-anchor="middle">Tools are referenced by these names only. Vendor vocabulary never appears in any skill file.</text>
+
+  <line class="connector" x1="220" y1="485" x2="220" y2="560"/>
+  <line class="connector" x1="530" y1="485" x2="530" y2="560"/>
+  <line class="connector" x1="840" y1="485" x2="840" y2="560"/>
+  <line class="connector" x1="1150" y1="485" x2="1150" y2="560"/>
+
+  <text class="row-label" x="80" y="550">ONE MCP SERVER PER CRM · VENDOR MAPPING LIVES HERE</text>
+  <line x1="80" y1="562" x2="650" y2="562" stroke="#D8CDB7"/>
+
+  <rect class="node-cream" x="80" y="575" width="280" height="105" rx="4"/>
+  <text class="node-text-bold" x="220" y="603" text-anchor="middle">pipedrive-mcp</text>
+  <text class="vendor-text" x="220" y="624" text-anchor="middle">worked example, shipped</text>
+  <text class="vendor-text" x="220" y="640" text-anchor="middle">api.pipedrive.com/v1</text>
+  <text class="vendor-text" x="220" y="656" text-anchor="middle">api_token query param</text>
+  <line x1="100" y1="668" x2="200" y2="668" stroke="#5A8C6F" stroke-width="2"/>
+
+  <rect class="node-cream" x="390" y="575" width="280" height="105" rx="4"/>
+  <text class="node-text-bold" x="530" y="603" text-anchor="middle">hubspot-mcp</text>
+  <text class="vendor-text" x="530" y="624" text-anchor="middle">adapt _crm-template</text>
+  <text class="vendor-text" x="530" y="640" text-anchor="middle">api.hubapi.com</text>
+  <text class="vendor-text" x="530" y="656" text-anchor="middle">bearer (private app)</text>
+  <line x1="410" y1="668" x2="510" y2="668" stroke="#D9A93B" stroke-width="2"/>
+
+  <rect class="node-cream" x="700" y="575" width="280" height="105" rx="4"/>
+  <text class="node-text-bold" x="840" y="603" text-anchor="middle">salesforce-mcp</text>
+  <text class="vendor-text" x="840" y="624" text-anchor="middle">adapt _crm-template</text>
+  <text class="vendor-text" x="840" y="640" text-anchor="middle">my-instance.salesforce.com</text>
+  <text class="vendor-text" x="840" y="656" text-anchor="middle">OAuth bearer</text>
+  <line x1="720" y1="668" x2="820" y2="668" stroke="#D9A93B" stroke-width="2"/>
+
+  <rect class="node-cream" x="1010" y="575" width="280" height="105" rx="4"/>
+  <text class="node-text-bold" x="1150" y="603" text-anchor="middle">your-crm-mcp</text>
+  <text class="vendor-text" x="1150" y="624" text-anchor="middle">Close / Folk / Attio /</text>
+  <text class="vendor-text" x="1150" y="640" text-anchor="middle">ActiveCampaign / Copper /</text>
+  <text class="vendor-text" x="1150" y="656" text-anchor="middle">Zoho / anything with an API</text>
+  <line x1="1030" y1="668" x2="1130" y2="668" stroke="#D9A93B" stroke-width="2"/>
+
+  <text class="callout" x="750" y="725" text-anchor="middle">Switch CRMs by writing one MCP server. Every skill keeps working.</text>
+
+  <text class="footer-callout" x="80" y="755">@nifinet · Sortlist</text>
+  <text class="footer-callout" x="1420" y="755" text-anchor="end">SWAP CRM, SKILLS UNCHANGED</text>
+</svg>

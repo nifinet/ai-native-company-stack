@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AI-Native Company Stack — Cover</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #EFEDE5;
+    --ink: #1a1a1a;
+    --ink-soft: #6b665a;
+    --ink-fade: #9c9686;
+    --green: #0E5C3F;
+    --green-soft: #C9DCCF;
+    --green-edge: #8FAE9A;
+    --rule: #C9C2B0;
+    --grey-badge: #8a8170;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #ddd; }
+  .cover {
+    width: 1200px;
+    height: 500px;
+    background: var(--paper);
+    padding: 34px 64px 30px;
+    font-family: "Cormorant Garamond", "Times New Roman", serif;
+    color: var(--ink);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .eyebrow {
+    font-family: "Inter", sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--ink-fade);
+    margin-bottom: 10px;
+  }
+  .title {
+    font-size: 46px;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    line-height: 1.04;
+    margin: 0 0 7px;
+  }
+  .title em {
+    font-style: italic;
+    font-weight: 600;
+    color: var(--green);
+  }
+  .subtitle {
+    font-style: italic;
+    font-weight: 400;
+    font-size: 16.5px;
+    color: var(--ink-soft);
+    letter-spacing: 0.005em;
+    margin: 0 0 18px 2px;
+  }
+
+  .diagram {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 96px 1fr;
+    column-gap: 14px;
+    align-items: stretch;
+    padding-top: 2px;
+  }
+  .col-stack { display: flex; flex-direction: column; align-items: stretch; }
+
+  .badge {
+    align-self: flex-start;
+    font-family: "Inter", sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    padding: 6px 13px;
+    border-radius: 3px;
+    margin-bottom: 12px;
+  }
+  .badge.dim { background: var(--grey-badge); color: #fff; }
+  .badge.live { background: var(--green); color: #fff; }
+
+  .rows { display: flex; flex-direction: column; gap: 7px; }
+
+  .row-item {
+    border: 1px solid var(--rule);
+    background: #FAF8F1;
+    border-radius: 3px;
+    padding: 7px 13px;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--ink);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    line-height: 1.15;
+  }
+  .row-item .when {
+    font-family: "Inter", sans-serif;
+    font-size: 9.5px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    white-space: nowrap;
+    padding-left: 10px;
+  }
+  .row-item.dim {
+    color: var(--ink-fade);
+    font-style: italic;
+    text-decoration: line-through;
+    text-decoration-color: var(--ink-fade);
+    text-decoration-thickness: 1px;
+    background: #ECE9DF;
+    border-color: #D7D1BE;
+  }
+  .row-item.live { background: var(--green-soft); border-color: var(--green-edge); }
+  .row-item.live .when { color: var(--green); }
+
+  .arrow {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--green);
+    font-family: "Inter", sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    gap: 6px;
+    padding-top: 30px;
+  }
+  .arrow svg { display: block; }
+  .arrow .word { color: var(--ink-soft); }
+
+  .kicker {
+    margin-top: 13px;
+    text-align: center;
+    font-family: "Inter", sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--green);
+  }
+</style>
+</head>
+<body>
+<div class="cover" id="cover">
+  <div class="eyebrow">The 2026 AI-Native Company Stack</div>
+  <h1 class="title">Run your company on a stack of <em>agents</em>.</h1>
+  <p class="subtitle">The work that eats your team&rsquo;s week, handed to agents that run on a schedule.</p>
+
+  <div class="diagram">
+    <!-- LEFT: by hand -->
+    <div class="col-stack">
+      <div class="badge dim">By hand</div>
+      <div class="rows">
+        <div class="row-item dim"><span>Monday status notes</span></div>
+        <div class="row-item dim"><span>Briefs on new leads</span></div>
+        <div class="row-item dim"><span>First drafts</span></div>
+        <div class="row-item dim"><span>Morning market scan</span></div>
+        <div class="row-item dim"><span>Friday retro</span></div>
+        <div class="row-item dim"><span>Final QA pass</span></div>
+      </div>
+    </div>
+
+    <!-- ARROW -->
+    <div class="arrow">
+      <svg width="52" height="14" viewBox="0 0 52 14" fill="none">
+        <line x1="0" y1="7" x2="48" y2="7" stroke="#0E5C3F" stroke-width="1.4"/>
+        <polyline points="42,2 48,7 42,12" stroke="#0E5C3F" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <div class="word">Hand off</div>
+    </div>
+
+    <!-- RIGHT: run by agents -->
+    <div class="col-stack">
+      <div class="badge live">Run by agents</div>
+      <div class="rows">
+        <div class="row-item live"><span>Business digest</span><span class="when">Mon 7am</span></div>
+        <div class="row-item live"><span>Lead brief</span><span class="when">On new lead</span></div>
+        <div class="row-item live"><span>Draft engine</span><span class="when">On brief</span></div>
+        <div class="row-item live"><span>Morning radar</span><span class="when">Daily 9am</span></div>
+        <div class="row-item live"><span>Retro prep</span><span class="when">Fri 4pm</span></div>
+        <div class="row-item live"><span>Output QA</span><span class="when">On review</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="kicker">&mdash; Build in Claude Code &middot; Run on Hermes &mdash;</div>
+</div>
+</body>
+</html>

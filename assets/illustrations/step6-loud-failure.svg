@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 700" width="1500" height="700">
+  <defs>
+    <style>
+      .paper { fill: #F2E9D8; }
+      .border-line { stroke: #D8CDB7; stroke-width: 1; fill: none; }
+      .eyebrow { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; letter-spacing: 3px; fill: #6B7C73; font-size: 13px; }
+      .title { font-family: 'Crimson Pro', Georgia, serif; font-weight: 600; fill: #1F3D34; }
+      .title-italic { font-family: 'Crimson Pro', Georgia, serif; font-style: italic; fill: #1F3D34; }
+      .card { fill: #FAF3E1; stroke: #D8CDB7; stroke-width: 1; }
+      .pill-red { fill: #C84B3A; }
+      .pill-green { fill: #2D5F4E; }
+      .pill-text { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; letter-spacing: 1.5px; fill: #FAF3E1; font-size: 13px; }
+      .step { font-family: 'Crimson Pro', Georgia, serif; fill: #1F3D34; font-size: 16px; }
+      .step-dim { font-family: 'Crimson Pro', Georgia, serif; font-style: italic; fill: #4A5D54; font-size: 13px; }
+      .dot-red { fill: #C84B3A; }
+      .dot-green { fill: #5A8C6F; }
+      .conn-red { stroke: #E0A99E; stroke-width: 2; fill: none; }
+      .conn-green { stroke: #A6C4B0; stroke-width: 2; fill: none; }
+      .callout-fill { fill: #E8E4D2; stroke: #B8C5B8; stroke-width: 1; }
+      .callout-text { font-family: 'Crimson Pro', Georgia, serif; font-style: italic; fill: #1F3D34; font-size: 16px; }
+      .footer-callout { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; letter-spacing: 3px; fill: #6B7C73; font-size: 12px; }
+    </style>
+  </defs>
+
+  <rect class="paper" width="1500" height="700"/>
+  <rect class="border-line" x="40" y="40" width="1420" height="620"/>
+
+  <text class="eyebrow" x="750" y="98" text-anchor="middle">STEP 6 · WHEN AN AGENT BREAKS</text>
+  <line x1="650" y1="116" x2="850" y2="116" stroke="#D8CDB7" stroke-width="1"/>
+
+  <text x="750" y="166" text-anchor="middle" font-size="36">
+    <tspan class="title">Make failure </tspan>
+    <tspan class="title-italic">loud</tspan>
+    <tspan class="title">.</tspan>
+  </text>
+
+  <!-- Left card: silent failure -->
+  <rect class="card" x="110" y="210" width="560" height="320" rx="6"/>
+  <rect class="pill-red" x="110" y="210" width="560" height="36"/>
+  <text class="pill-text" x="135" y="234">SILENT FAILURE · THE DEFAULT</text>
+
+  <circle class="dot-red" cx="148" cy="285" r="5"/>
+  <text class="step" x="166" y="290">The agent hits an error and stops.</text>
+  <line class="conn-red" x1="148" y1="293" x2="148" y2="318"/>
+  <circle class="dot-red" cx="148" cy="328" r="5"/>
+  <text class="step" x="166" y="333">Nothing posts. The channel is quiet.</text>
+  <line class="conn-red" x1="148" y1="336" x2="148" y2="361"/>
+  <circle class="dot-red" cx="148" cy="371" r="5"/>
+  <text class="step" x="166" y="376">Everyone reads quiet as "a calm week."</text>
+  <line class="conn-red" x1="148" y1="379" x2="148" y2="404"/>
+  <circle class="dot-red" cx="148" cy="414" r="5"/>
+  <text class="step" x="166" y="419">Weeks pass. No one notices it is dead.</text>
+  <line class="conn-red" x1="148" y1="422" x2="148" y2="447"/>
+  <circle class="dot-red" cx="148" cy="457" r="5"/>
+  <text class="step" x="166" y="462">The missed deal surfaces later,</text>
+  <text class="step-dim" x="166" y="486">ten times more expensive to fix.</text>
+
+  <!-- Right card: loud failure -->
+  <rect class="card" x="830" y="210" width="560" height="320" rx="6"/>
+  <rect class="pill-green" x="830" y="210" width="560" height="36"/>
+  <text class="pill-text" x="855" y="234">LOUD FAILURE · WHAT TO BUILD</text>
+
+  <circle class="dot-green" cx="868" cy="285" r="5"/>
+  <text class="step" x="886" y="290">The agent hits an error.</text>
+  <line class="conn-green" x1="868" y1="293" x2="868" y2="318"/>
+  <circle class="dot-green" cx="868" cy="328" r="5"/>
+  <text class="step" x="886" y="333">It retries with backoff.</text>
+  <line class="conn-green" x1="868" y1="336" x2="868" y2="361"/>
+  <circle class="dot-green" cx="868" cy="371" r="5"/>
+  <text class="step" x="886" y="376">It logs the failure to a #failures channel.</text>
+  <line class="conn-green" x1="868" y1="379" x2="868" y2="404"/>
+  <circle class="dot-green" cx="868" cy="414" r="5"/>
+  <text class="step" x="886" y="419">It posts a stub instead of nothing:</text>
+  <text class="step-dim" x="886" y="443">"tracker is down, here is last week's."</text>
+  <line class="conn-green" x1="868" y1="450" x2="868" y2="468"/>
+  <circle class="dot-green" cx="868" cy="478" r="5"/>
+  <text class="step" x="886" y="483">The team sees it the same morning.</text>
+
+  <!-- Bottom callout -->
+  <rect class="callout-fill" x="110" y="560" width="1280" height="56" rx="6"/>
+  <text class="callout-text" x="750" y="594" text-anchor="middle">A quiet agent looks exactly like a working one. The whole job is to make it impossible to fail in silence.</text>
+
+  <text class="footer-callout" x="80" y="648">@nifinet · Sortlist</text>
+  <text class="footer-callout" x="1420" y="648" text-anchor="end">RETRY · LOG · STUB · NEVER SILENCE</text>
+</svg>

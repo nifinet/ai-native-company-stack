@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 800" width="1500" height="800">
+  <defs>
+    <style>
+      .paper { fill: #F2E9D8; }
+      .border-line { stroke: #D8CDB7; stroke-width: 1; fill: none; }
+      .eyebrow { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; letter-spacing: 3px; fill: #6B7C73; font-size: 13px; }
+      .title { font-family: 'Crimson Pro', Georgia, serif; font-weight: 600; fill: #1F3D34; }
+      .title-italic { font-family: 'Crimson Pro', Georgia, serif; font-style: italic; fill: #1F3D34; }
+      .row-label { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; letter-spacing: 1.5px; fill: #6B7C73; font-size: 11px; }
+      .src { fill: #FAF3E1; stroke: #D8CDB7; stroke-width: 1; }
+      .src-text { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; fill: #1F3D34; font-size: 15px; }
+      .merge { fill: #E8E4D2; stroke: #2D5F4E; stroke-width: 1.5; }
+      .merge-text { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; letter-spacing: 1px; fill: #2D5F4E; font-size: 14px; }
+      .tier { fill: #FAF3E1; stroke: #D8CDB7; stroke-width: 1; }
+      .tier-title { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; fill: #1F3D34; font-size: 14px; }
+      .tier-sub { font-family: 'Crimson Pro', Georgia, serif; font-style: italic; fill: #4A5D54; font-size: 12px; }
+      .connector { stroke: #B8C5B8; stroke-width: 1; fill: none; stroke-dasharray: 2 3; }
+      .dot-green { fill: #5A8C6F; }
+      .dot-yellow { fill: #D9A93B; }
+      .dot-grey { fill: #8E9A8E; }
+      .digest { fill: #355847; }
+      .digest-text { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; fill: #FAF3E1; font-size: 15px; }
+      .digest-sub { font-family: 'Crimson Pro', Georgia, serif; font-style: italic; fill: #D8CDB7; font-size: 13px; }
+      .footer-callout { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; letter-spacing: 3px; fill: #6B7C73; font-size: 12px; }
+    </style>
+  </defs>
+
+  <rect class="paper" width="1500" height="800"/>
+  <rect class="border-line" x="40" y="40" width="1420" height="720"/>
+
+  <text class="eyebrow" x="750" y="100" text-anchor="middle">STEP 3 · THE MORNING RADAR</text>
+  <line x1="650" y1="118" x2="850" y2="118" stroke="#D8CDB7" stroke-width="1"/>
+
+  <text x="750" y="170" text-anchor="middle" font-size="34">
+    <tspan class="title">Many sources in. </tspan>
+    <tspan class="title-italic">One ranked digest</tspan>
+    <tspan class="title"> out.</tspan>
+  </text>
+
+  <!-- Row 1: sources -->
+  <text class="row-label" x="80" y="225">SWEEP THE LAST 24 HOURS</text>
+  <line x1="80" y1="237" x2="320" y2="237" stroke="#D8CDB7"/>
+
+  <rect class="src" x="120" y="250" width="220" height="56" rx="4"/>
+  <text class="src-text" x="230" y="284" text-anchor="middle">X</text>
+  <rect class="src" x="360" y="250" width="220" height="56" rx="4"/>
+  <text class="src-text" x="470" y="284" text-anchor="middle">LinkedIn</text>
+  <rect class="src" x="600" y="250" width="220" height="56" rx="4"/>
+  <text class="src-text" x="710" y="284" text-anchor="middle">Reddit</text>
+  <rect class="src" x="840" y="250" width="220" height="56" rx="4"/>
+  <text class="src-text" x="950" y="284" text-anchor="middle">Hacker News</text>
+  <rect class="src" x="1080" y="250" width="220" height="56" rx="4"/>
+  <text class="src-text" x="1190" y="284" text-anchor="middle">Open web</text>
+
+  <line class="connector" x1="230" y1="306" x2="230" y2="350"/>
+  <line class="connector" x1="470" y1="306" x2="470" y2="350"/>
+  <line class="connector" x1="710" y1="306" x2="710" y2="350"/>
+  <line class="connector" x1="950" y1="306" x2="950" y2="350"/>
+  <line class="connector" x1="1190" y1="306" x2="1190" y2="350"/>
+
+  <!-- Merge bar -->
+  <rect class="merge" x="120" y="350" width="1180" height="56" rx="4"/>
+  <text class="merge-text" x="710" y="384" text-anchor="middle">DE-DUPLICATE ACROSS SOURCES · SUPPRESS ANYTHING SEEN IN THE LAST 7 DAYS</text>
+
+  <!-- connectors to tiers -->
+  <line class="connector" x1="320" y1="406" x2="320" y2="450"/>
+  <line class="connector" x1="710" y1="406" x2="710" y2="450"/>
+  <line class="connector" x1="1100" y1="406" x2="1100" y2="450"/>
+
+  <!-- Row: tiers -->
+  <text class="row-label" x="80" y="444">RANK INTO TIERS</text>
+  <line x1="80" y1="456" x2="260" y2="456" stroke="#D8CDB7"/>
+
+  <rect class="tier" x="120" y="468" width="360" height="100" rx="4"/>
+  <circle class="dot-green" cx="148" cy="496" r="6"/>
+  <text class="tier-title" x="166" y="501">Tier 1 · In-market signals</text>
+  <text class="tier-sub" x="140" y="528">A funding round, a key hire, a competitor</text>
+  <text class="tier-sub" x="140" y="546">named in public. Act this week.</text>
+
+  <rect class="tier" x="530" y="468" width="360" height="100" rx="4"/>
+  <circle class="dot-yellow" cx="558" cy="496" r="6"/>
+  <text class="tier-title" x="576" y="501">Tier 2 · Competitor moves</text>
+  <text class="tier-sub" x="550" y="528">A launch, a price change, a teardown</text>
+  <text class="tier-sub" x="550" y="546">worth knowing about today.</text>
+
+  <rect class="tier" x="940" y="468" width="360" height="100" rx="4"/>
+  <circle class="dot-grey" cx="968" cy="496" r="6"/>
+  <text class="tier-title" x="986" y="501">Tier 3 · Our mentions</text>
+  <text class="tier-sub" x="960" y="528">Someone talking about us, worth a</text>
+  <text class="tier-sub" x="960" y="546">reply or a quiet note.</text>
+
+  <line class="connector" x1="710" y1="568" x2="710" y2="612"/>
+
+  <!-- Digest -->
+  <rect class="digest" x="320" y="612" width="780" height="92" rx="4"/>
+  <text class="digest-text" x="710" y="650" text-anchor="middle">One digest to #radar, top item first</text>
+  <text class="digest-sub" x="710" y="678" text-anchor="middle">a one-line move beside each: reply · DM · monitor · ignore</text>
+
+  <text class="footer-callout" x="80" y="745">@nifinet · Sortlist</text>
+  <text class="footer-callout" x="1420" y="745" text-anchor="end">THE NIGHT SHIFT, WRITTEN AS A SKILL</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 700" width="1500" height="700">
+  <defs>
+    <style>
+      .paper { fill: #F2E9D8; }
+      .border-line { stroke: #D8CDB7; stroke-width: 1; fill: none; }
+      .eyebrow { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; letter-spacing: 3px; fill: #6B7C73; font-size: 13px; }
+      .title { font-family: 'Crimson Pro', Georgia, serif; font-weight: 600; fill: #1F3D34; }
+      .title-italic { font-family: 'Crimson Pro', Georgia, serif; font-style: italic; fill: #1F3D34; }
+      .card-cream { fill: #FAF3E1; stroke: #D8CDB7; stroke-width: 1; }
+      .pill-grey { fill: #8E9A8E; }
+      .pill-green { fill: #2D5F4E; }
+      .pill-text { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; letter-spacing: 2px; fill: #FAF3E1; font-size: 13px; }
+      .big-muted { font-family: 'Crimson Pro', Georgia, serif; font-weight: 600; fill: #9AA39A; }
+      .big-green { font-family: 'Crimson Pro', Georgia, serif; font-weight: 700; fill: #2D5F4E; }
+      .lab { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; fill: #1F3D34; font-size: 18px; }
+      .sub { font-family: 'Crimson Pro', Georgia, serif; font-style: italic; fill: #4A5D54; font-size: 15px; }
+      .strike { stroke: #C84B3A; stroke-width: 2; }
+      .arrow { stroke: #6B7C73; stroke-width: 2; fill: none; }
+      .arrow-lab { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; letter-spacing: 1px; fill: #6B7C73; font-size: 12px; }
+      .callout-fill { fill: #E8E4D2; stroke: #B8C5B8; stroke-width: 1; }
+      .callout-text { font-family: 'Crimson Pro', Georgia, serif; font-style: italic; fill: #1F3D34; font-size: 17px; }
+      .footer-callout { font-family: 'Helvetica Neue', Arial, sans-serif; font-weight: 600; letter-spacing: 3px; fill: #6B7C73; font-size: 12px; }
+    </style>
+  </defs>
+
+  <rect class="paper" width="1500" height="700"/>
+  <rect class="border-line" x="40" y="40" width="1420" height="620"/>
+
+  <text class="eyebrow" x="750" y="98" text-anchor="middle">THE SHIFT NOBODY HAS PRICED IN</text>
+  <line x1="650" y1="116" x2="850" y2="116" stroke="#D8CDB7" stroke-width="1"/>
+
+  <text x="750" y="168" text-anchor="middle" font-size="36">
+    <tspan class="title">The company now runs on </tspan>
+    <tspan class="title-italic">two budgets</tspan>
+    <tspan class="title">.</tspan>
+  </text>
+
+  <!-- Left: salary budget -->
+  <rect class="card-cream" x="110" y="220" width="560" height="280" rx="6"/>
+  <rect class="pill-grey" x="110" y="220" width="560" height="40" rx="0"/>
+  <text class="pill-text" x="135" y="246">SALARY BUDGET</text>
+  <text class="big-muted" x="390" y="385" text-anchor="middle" font-size="120">5</text>
+  <line class="strike" x1="320" y1="350" x2="460" y2="350"/>
+  <text class="lab" x="390" y="425" text-anchor="middle">developers we were going to hire</text>
+  <text class="sub" x="390" y="455" text-anchor="middle">Planned for 2026. Reversed.</text>
+
+  <!-- Center arrow -->
+  <line class="arrow" x1="680" y1="360" x2="820" y2="360"/>
+  <polyline class="arrow" points="808,351 824,360 808,369"/>
+  <text class="arrow-lab" x="750" y="345" text-anchor="middle">REALLOCATED TO</text>
+
+  <!-- Right: token budget -->
+  <rect class="card-cream" x="830" y="220" width="560" height="280" rx="6"/>
+  <rect class="pill-green" x="830" y="220" width="560" height="40" rx="0"/>
+  <text class="pill-text" x="855" y="246">TOKEN BUDGET</text>
+  <text class="big-green" x="1110" y="380" text-anchor="middle" font-size="92">~$400</text>
+  <text class="lab" x="1110" y="420" text-anchor="middle">per month in API calls</text>
+  <text class="sub" x="1110" y="452" text-anchor="middle">14 agents · 24/7 · scrape, write, analyze, engage</text>
+
+  <!-- Bottom callout -->
+  <rect class="callout-fill" x="110" y="540" width="1280" height="72" rx="6"/>
+  <text class="callout-text" x="750" y="575" text-anchor="middle">In a few years every company will carry a salary budget and a token budget.</text>
+  <text class="callout-text" x="750" y="600" text-anchor="middle">Miss what is happening now and you fall to the back of the pack within months.</text>
+
+  <text class="footer-callout" x="80" y="645">@nifinet · Sortlist</text>
+  <text class="footer-callout" x="1420" y="645" text-anchor="end">5 HIRES → 14 AGENTS</text>
+</svg>
